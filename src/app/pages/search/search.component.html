@@ -1,0 +1,161 @@
+
+
+<!--<div class="container mt-4">
+  <h2>🚌 Bus Booking</h2>
+
+  <!-- Search Form 
+  <div class="row mt-3">
+    <div class="col-md-4">
+      <label>From City</label>
+      <select [(ngModel)]="fromCity" class="form-control">
+        <option value="">Select City</option>
+        <option *ngFor="let city of sourceCities" [value]="city">{{ city }}</option>
+      </select>
+    </div>
+
+    <div class="col-md-4">
+      <label>To City</label>
+      <select [(ngModel)]="toCity" class="form-control">
+        <option value="">Select City</option>
+        <option *ngFor="let city of destinationCities" [value]="city">{{ city }}</option>
+      </select>
+    </div>
+
+    <div class="col-md-4 d-flex align-items-end">
+      <button class="btn btn-primary w-100" (click)="searchBuses()">Search</button>
+    </div>
+  </div>
+
+  <!-- Bus Results 
+  <div class="mt-4">
+    <h4>Available Buses</h4>
+    <div *ngIf="buses.length === 0" class="text-danger mt-2">
+      No buses found for selected cities.
+    </div>
+    <div *ngFor="let bus of buses" class="bus-card border p-2 mt-2 rounded">
+      <h5>{{ bus.busName }}</h5>
+      <p><b>From:</b> {{ bus.sourceCity }} → <b>To:</b> {{ bus.destinationCity }}</p>
+      <p><b>Departure:</b> {{ bus.departureTime }}</p>
+      <p><b>Arrival:</b> {{ bus.arrivalTime }}</p>
+      <p><b>Price:</b> ₹{{ bus.price }}</p>
+      <button class="btn btn-success">Book Now</button>
+    </div>
+  </div>
+</div>-->
+
+<!--<div class="container mt-4">
+  <h2>🚌 Bus Booking</h2>
+
+  <!-- Search Form 
+  <div class="row mt-3">
+    <div class="col-md-4">
+      <label>From City</label>
+      <select [(ngModel)]="fromCity" class="form-control">
+        <option value="">Select City</option>
+        <option *ngFor="let city of sourceCities" [value]="city">{{ city }}</option>
+      </select>
+    </div>
+
+    <div class="col-md-4">
+      <label>To City</label>
+      <select [(ngModel)]="toCity" class="form-control">
+        <option value="">Select City</option>
+        <option *ngFor="let city of destinationCities" [value]="city">{{ city }}</option>
+      </select>
+    </div>
+
+    <div class="col-md-4 d-flex align-items-end">
+      <button class="btn btn-primary w-100" (click)="searchBuses()">Search</button>
+    </div>
+  </div>
+
+  <!-- Bus Results 
+  <div class="mt-4">
+    <h4>Available Buses</h4>
+    <div *ngIf="buses.length === 0" class="text-danger mt-2">
+      No buses found for selected cities.
+    </div>
+
+    <div *ngFor="let bus of buses" class="bus-card border p-2 mt-2 rounded shadow-sm">
+      <h5 class="text-primary">{{ bus.busName }}</h5>
+      <p><b>From:</b> {{ bus.sourceCity }} → <b>To:</b> {{ bus.destinationCity }}</p>
+      <p><b>Departure:</b> {{ bus.departureTime }}</p>
+      <p><b>Arrival:</b> {{ bus.arrivalTime }}</p>
+      <p><b>Price:</b> ₹{{ bus.price }}</p>
+      <button class="btn btn-success" (click)="bookNow(bus.id)">Book Now</button>
+    </div>
+  </div>
+</div>-->
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">🚌 Find Your Bus</h2>
+
+  <!-- Search Card -->
+  <div class="card p-4 shadow-lg border-0 rounded-4 bg-light">
+    <div class="row g-3">
+      <!-- From City -->
+      <div class="col-md-4">
+        <label class="form-label fw-bold">From City</label>
+        <select [(ngModel)]="fromCity" class="form-control">
+          <option value="">-- Select City --</option>
+          <option *ngFor="let city of sourceCities" [value]="city">{{ city }}</option>
+        </select>
+      </div>
+
+      <!-- To City -->
+      <div class="col-md-4">
+        <label class="form-label fw-bold">To City</label>
+        <select [(ngModel)]="toCity" class="form-control">
+          <option value="">-- Select City --</option>
+          <option *ngFor="let city of destinationCities" [value]="city">{{ city }}</option>
+        </select>
+      </div>
+
+      <!-- Search Button -->
+      <div class="col-md-4 d-flex align-items-end">
+        <button class="btn btn-primary w-100 fw-bold" (click)="searchBuses()">
+          🔍 Search Buses
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Results -->
+  <div class="mt-5" *ngIf="buses.length > 0">
+    <h4 class="mb-3">✅ Available Buses</h4>
+    <table class="table table-hover shadow-sm border rounded-3">
+      <thead class="table-dark">
+        <tr>
+          <th>🚌 Bus</th>
+          <th>📍 From</th>
+          <th>🎯 To</th>
+          <th>⏰ Departure</th>
+          <th>💰 Price</th>
+          <th>🎟️ Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let bus of buses">
+          <td>{{ bus.busName }}</td>
+          <td>{{ bus.sourceCity }}</td>
+          <td>{{ bus.destinationCity }}</td>
+          <td>{{ bus.departureTime }}</td>
+          <td><span class="badge bg-success">₹{{ bus.price }}</span></td>
+          <td>
+            <button class="btn btn-success btn-sm" (click)="bookNow(bus.id)">
+              Book Now
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- No Results -->
+  <div
+    class="alert alert-warning mt-4 text-center shadow-sm"
+    *ngIf="buses.length === 0 && searchClicked"
+  >
+    🚫 No buses found for selected cities. Try again!
+  </div>
+</div>

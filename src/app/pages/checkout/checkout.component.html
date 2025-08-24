@@ -1,0 +1,52 @@
+<!--<div class="checkout-container">
+  <h2>Checkout</h2>
+
+  <form (ngSubmit)="onSubmit()">
+    <div>
+      <label>Name:</label>
+      <input type="text" [(ngModel)]="name" name="name" class="form-control">
+    </div>
+
+    <div>
+      <label>Email:</label>
+      <input type="email" [(ngModel)]="email" name="email" class="form-control">
+    </div>
+
+    <div>
+      <label>Phone:</label>
+      <input type="text" [(ngModel)]="phone" name="phone" class="form-control">
+    </div>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+</div>-->
+
+<div class="container mt-4">
+  <h2>Checkout</h2>
+
+  <!-- Show Selected Bus Info -->
+  <div *ngIf="selectedBus" class="card p-3 mb-3">
+    <h5>{{ selectedBus.busName }}</h5>
+    <p><b>From:</b> {{ selectedBus.sourceCity }} → <b>To:</b> {{ selectedBus.destinationCity }}</p>
+    <p><b>Departure:</b> {{ selectedBus.departureTime }} | <b>Arrival:</b> {{ selectedBus.arrivalTime }}</p>
+    <p><b>Seats:</b> {{ selectedSeats.join(', ') }}</p>
+    <p><b>Total Price:</b> ₹{{ selectedSeats.length * selectedBus.price }}</p>
+  </div>
+
+  <!-- User Details Form -->
+  <form (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label>Name</label>
+      <input [(ngModel)]="name" name="name" class="form-control" required />
+    </div>
+    <div class="mb-3">
+      <label>Email</label>
+      <input [(ngModel)]="email" name="email" type="email" class="form-control" required />
+    </div>
+    <div class="mb-3">
+      <label>Phone</label>
+      <input [(ngModel)]="phone" name="phone" class="form-control" required />
+    </div>
+    <button class="btn btn-success w-100" type="submit">Confirm Booking</button>
+  </form>
+</div>

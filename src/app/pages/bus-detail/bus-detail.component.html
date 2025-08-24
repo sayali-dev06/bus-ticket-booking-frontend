@@ -1,0 +1,20 @@
+
+
+<!--<h2>Available Buses</h2>
+<div *ngFor="let bus of buses" class="bus-card">
+  <p><b>{{ bus.from }}</b> → <b>{{ bus.to }}</b></p>
+  <p>Time: {{ bus.time }}</p>
+  <p>Price: ₹{{ bus.price }}</p>
+  <button (click)="viewDetails(bus.id)">View Details</button>
+</div>-->
+
+<h2>Bus Details</h2>
+<div class="bus-card" *ngIf="bus">
+  <p><b>{{ bus.from }}</b> → <b>{{ bus.to }}</b></p>
+  <p>Time: {{ bus.time }}</p>
+  <p>Price: ₹{{ bus.price }}</p>
+  <button (click)="proceedToSeats()">Proceed to Seat Selection</button>
+</div>
+<div *ngIf="!bus">
+  <p>Loading bus details...</p>
+</div>

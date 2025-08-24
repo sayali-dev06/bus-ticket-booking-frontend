@@ -1,0 +1,73 @@
+.bus-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.driver-seat {
+  font-weight: bold;
+  margin-bottom: 15px;
+  background: #eee;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.seat-row {
+  display: flex;
+  margin: 8px 0;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background-color: #28a745; /* available = green */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.seat.booked {
+  background-color: #dc3545; /* red = booked */
+  cursor: not-allowed;
+}
+
+.seat.selected {
+  background-color: #ffc107; /* yellow = selected */
+  color: black;
+}
+
+.passage {
+  width: 40px;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.legend-item {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+  border-radius: 4px;
+}
+
+.legend-item.available {
+  background-color: #28a745;
+}
+
+.legend-item.selected {
+  background-color: #ffc107;
+}
+
+.legend-item.booked {
+  background-color: #dc3545;
+}

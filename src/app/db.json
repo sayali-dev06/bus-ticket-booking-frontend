@@ -1,0 +1,199 @@
+{
+  "buses": [
+    {
+      "id": "1",
+      "busName": "VRL Travels",
+      "sourceCity": "Pune",
+      "destinationCity": "Goa",
+      "departureTime": "08:00 AM",
+      "arrivalTime": "02:00 PM",
+      "price": 600
+    },
+    {
+      "id": "2",
+      "busName": "Neeta Travels",
+      "sourceCity": "Mumbai",
+      "destinationCity": "Pune",
+      "departureTime": "07:00 AM",
+      "arrivalTime": "12:00 PM",
+      "price": 500
+    },
+    {
+      "id": "3",
+      "busName": "VRL Travels",
+      "sourceCity": "Pune",
+      "destinationCity": "Goa",
+      "departureTime": "08:00 PM",
+      "arrivalTime": "02:00 AM",
+      "price": 600
+    },
+    {
+      "id": "4",
+      "busName": "VRL Travels",
+      "sourceCity": "Islampur",
+      "destinationCity": "Nashik",
+      "departureTime": "03:00 PM",
+      "arrivalTime": "02:00 AM",
+      "price": 700
+    },
+    {
+      "id": "5",
+      "busName": "VRL Travels",
+      "sourceCity": "Islampur",
+      "destinationCity": "Mumbai",
+      "departureTime": "08:00 PM",
+      "arrivalTime": "05:00 AM",
+      "price": 700
+    },
+    {
+      "id": "6",
+      "busName": "VRL Travels",
+      "sourceCity": "Kolhapur",
+      "destinationCity": "Pune",
+      "departureTime": "04:00 PM",
+      "arrivalTime": "01:00 AM",
+      "price": 650
+    },
+    {
+      "id": "7",
+      "busName": "VRL Travels",
+      "sourceCity": "Sangli",
+      "destinationCity": "Kolhapur",
+      "departureTime": "10:00 AM",
+      "arrivalTime": "12:00 PM",
+      "price": 250
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "busId": 1,
+      "name": "Sayali",
+      "seats": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "9a80",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T05:40:20.603Z"
+    },
+    {
+      "id": "64ab",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T05:47:15.017Z"
+    },
+    {
+      "id": "fad3",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L1",
+        "L2"
+      ],
+      "date": "2025-08-18T05:52:32.850Z"
+    },
+    {
+      "id": "7460",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T12:38:49.434Z"
+    },
+    {
+      "id": "1be5",
+      "busId": 5,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T12:48:58.875Z"
+    },
+    {
+      "id": "cf22",
+      "name": "",
+      "email": "",
+      "phone": "",
+      "seats": [],
+      "bookingTime": "2025-08-18T12:55:56.496Z"
+    },
+    {
+      "id": "0cd2",
+      "name": "kavita",
+      "email": "sayalisawant6112001@gmil.com",
+      "phone": "09503408508",
+      "seats": [],
+      "bookingTime": "2025-08-18T12:56:21.819Z"
+    },
+    {
+      "id": "96bd",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L6"
+      ],
+      "date": "2025-08-18T13:52:26.581Z"
+    },
+    {
+      "id": "7991",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T15:31:20.161Z"
+    },
+    {
+      "id": "f4a1",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L5",
+        "L6"
+      ],
+      "date": "2025-08-18T15:52:26.664Z"
+    },
+    {
+      "id": "11da",
+      "name": "kavita sawant",
+      "email": "kavita@123",
+      "phone": "9503408508",
+      "seats": [],
+      "bookingTime": "2025-08-18T15:52:50.341Z"
+    },
+    {
+      "id": "b340",
+      "busId": 1,
+      "name": "Test User",
+      "email": "test@test.com",
+      "seats": [
+        "L7"
+      ],
+      "date": "2025-08-24T05:06:22.742Z"
+    }
+  ]
+}

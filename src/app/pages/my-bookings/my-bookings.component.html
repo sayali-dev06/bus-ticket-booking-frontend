@@ -1,0 +1,37 @@
+
+<!--<div class="container mt-4">
+  <h3>My Bookings</h3>
+  <div class="list-group mt-3">
+    <div class="list-group-item">
+      <div class="d-flex justify-content-between">
+        <span>Bus A - Pune → Mumbai</span>
+        <span><strong>₹500</strong></span>
+      </div>
+      <small>Seat No: 3 | Time: 10:00 PM</small>
+    </div>
+    <div class="list-group-item">
+      <div class="d-flex justify-content-between">
+        <span>Bus B - Pune → Nashik</span>
+        <span><strong>₹300</strong></span>
+      </div>
+      <small>Seat No: 5 | Time: 9:00 PM</small>
+    </div>
+  </div>
+</div>-->
+<div class="container mt-4">
+  <h2>My Bookings</h2>
+
+  <div *ngIf="bookings.length === 0" class="alert alert-info mt-3">
+    No bookings found.
+  </div>
+
+  <div *ngFor="let booking of bookings" class="card mt-3 p-3 shadow-sm">
+    <h5>Booking Details</h5>
+    <p><strong>Name:</strong> {{ booking.name }}</p>
+    <p><strong>Email:</strong> {{ booking.email }}</p>
+    <p><strong>Phone:</strong> {{ booking.phone }}</p>
+    <p><strong>Bus ID:</strong> {{ booking.busId }}</p>
+    <p><strong>Seats:</strong> {{ booking.seats.join(', ') }}</p>
+    <p><strong>Date:</strong> {{ booking.date | date: 'medium' }}</p>
+  </div>
+</div>
